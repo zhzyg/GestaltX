@@ -25,3 +25,7 @@ docs/plans/
 
 # Swift package compiler index output
 GestaltX.xcodeproj/-Xcc/
+
+# Temporary Xcode project copy created by scripts/install_to_device.sh
+.GestaltX-local.xcodeproj
+
